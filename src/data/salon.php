@@ -24,17 +24,17 @@ return [
     'bokadirekt_url' => 'https://www.bokadirekt.se/places/cml-massage-wellness-katrineholm-33316',
 
     'opening_hours' => [
-        'Måndag'  => '09:00 - 21:00',
-        'Tisdag'  => '09:00 - 21:00',
-        'Onsdag'  => '09:00 - 21:00',
-        'Torsdag' => '09:00 - 21:00',
-        'Fredag'  => '09:00 - 21:00',
-        'Lördag'  => '13:00 - 21:00',
-        'Söndag'  => '13:00 - 21:00',
+        'Måndag'  => '15:00 - 21:00',
+        'Tisdag'  => '15:00 - 21:00',
+        'Onsdag'  => '15:00 - 21:00',
+        'Torsdag' => '15:00 - 21:00',
+        'Fredag'  => '15:00 - 21:00',
+        'Lördag'  => '15:00 - 21:00',
+        'Söndag'  => '15:00 - 21:00',
     ],
 
     // Schema.org openingHoursSpecification format
-    'opening_hours_schema' => 'Mo-Su 13:30-21:00',
+    'opening_hours_schema' => 'Mo-Su 15:00-21:00',
 
     'rating' => [
         'value' => 4.9,
