@@ -7,7 +7,7 @@ $slug = $_GET['slug'] ?? '';
 $service = get_service_by_slug($slug);
 $treatment = get_treatment_by_slug($slug);
 
-if (!$service || !$treatment) {
+if (!$service || !$treatment || ($service['hidden'] ?? false) || ($treatment['hidden'] ?? false)) {
     http_response_code(404);
     $page_title = 'Sidan hittades inte – CML Massage & Wellness';
     $page_description = '';

@@ -9,7 +9,7 @@
       "Under behandlingen kan du förvänta dig att teknikerna anpassas utifrån dina specifika behov och önskemål, vilket kan innebära fokus på särskilda problemområden eller en generell känsla av välbefinnande och avslappning. Efter behandlingen rekommenderas det att dricka mycket vatten för att hjälpa till att eliminera toxiner som frigjorts från musklerna. Det är också bra att vila och undvika ansträngande aktiviteter för att ge kroppen tid att återhämta sig. Viss mild ömhet kan förekomma, men bör avta inom ett par dagar. Ett varmt bad eller bastu kan förlänga de avslappnande effekterna av massagen."
     ],
     "booking_heading": "Boka din klassiska massage idag",
-    "booking_intro": "CML Massage & Wellness erbjuder följande massagebehandlingar för att passa dina behov. Du kan antingen köra halvkropp i 45 minuter eller välja helkroppsmassage i 60 eller 90 minuter. Eller varför inte lägga till IR bastu i din massageupplevelse för en mer holistisk hälsoupplevelse?",
+    "booking_intro": "CML Massage & Wellness erbjuder följande massagebehandlingar för att passa dina behov. Du kan antingen köra halvkropp i 45 minuter eller välja helkroppsmassage i 60 eller 90 minuter.",
     "booking_cards": [
       {
         "label": "Svensk Klassisk Massage (Halvkropp)",
@@ -19,21 +19,15 @@
       },
       {
         "label": "Svensk Klassisk Massage (Helkropp)",
-        "price": 785,
+        "price": 800,
         "duration": "60 minuter",
         "bokadirekt_url": "https://www.bokadirekt.se/boka-tjanst/cml-massage-wellness-katrineholm-33316/svensk-klassisk-massage-60-min-helkropp-344821"
       },
       {
         "label": "Svensk Klassisk Massage (Helkropp)",
-        "price": 1177,
+        "price": 1390,
         "duration": "90 minuter",
         "bokadirekt_url": "https://www.bokadirekt.se/boka-tjanst/cml-massage-wellness-katrineholm-33316/svensk-klassisk-massage-90-min-helkropp-344820"
-      },
-      {
-        "label": "Svensk Klassisk Massage 60 min med 30 min IR Bastu",
-        "price": 1000,
-        "duration": "90 minuter",
-        "bokadirekt_url": "https://www.bokadirekt.se/boka-tjanst/cml-massage-wellness-katrineholm-33316/30-min-ir-bastu-och-60-min-svensk-klassisk-massage-2086946"
       }
     ],
     "reviews": [
@@ -95,12 +89,12 @@
       "Stress och dålig ergonomi bidrar också till problemet. Stress kan orsaka muskelspänningar, vilket ofta manifesterar sig i huvudvärk och stelhet i nacke och axlar. Dålig ergonomi på arbetsplatsen, som felaktigt inställda stolar och skrivbord, förvärrar belastningen på musklerna och kan leda till långvariga smärtproblem om de inte åtgärdas."
     ],
     "booking_heading": "Boka din nack-och axel massage idag",
-    "booking_intro": "CML Massage & Wellness erbjuder en omfattande massagebehandling för huvud, axlar och nacke i 60 minuter. Boka din behandling och känn effekten redan idag!",
+    "booking_intro": "CML Massage & Wellness erbjuder en omfattande massagebehandling för huvud, axlar och nacke i 45 minuter. Boka din behandling och känn effekten redan idag!",
     "booking_cards": [
       {
         "label": "Head, Neck & Shoulders",
-        "price": 785,
-        "duration": "60 minuter",
+        "price": 695,
+        "duration": "45 minuter",
         "bokadirekt_url": "https://www.bokadirekt.se/boka-tjanst/cml-massage-wellness-katrineholm-33316/head-neck-shoulders-60-min-2088231"
       }
     ],
@@ -133,17 +127,17 @@
       "Trots olika tekniker överlappar de två i sina fördelar och mål. Båda kan minska muskelspänningar och smärta, förbättra cirkulationen och främja bättre hållning och rörelse. Genom att förstå deras tekniker och fördelar kan man välja den massagetyp som bäst passar ens behov och bidra till bättre kroppslig hälsa."
     ],
     "booking_heading": "Boka din Djupvävnadsmassage idag",
-    "booking_intro": "CML Massage & Wellness erbjuder följande massagebehandlingar för att passa dina behov. Du kan antingen köra djupvävnadsmassage i 60 eller 90 minuter. Och varför inte lägga till IR bastu i din massageupplevelse för en mer holistisk hälsoupplevelse?",
+    "booking_intro": "CML Massage & Wellness erbjuder följande massagebehandlingar för att passa dina behov. Du kan antingen köra djupvävnadsmassage i 60 eller 90 minuter.",
     "booking_cards": [
       {
-        "label": "Djupvävnadsmassage",
-        "price": 1177,
+        "label": "CML Djupvävnad, Koppning & Fasciabehandling",
+        "price": 1390,
         "duration": "90 minuter",
         "bokadirekt_url": "https://www.bokadirekt.se/boka-tjanst/cml-massage-wellness-katrineholm-33316/djupvavnadsmassage-90-min-344819"
       },
       {
-        "label": "Djupvävnadsmassage",
-        "price": 869,
+        "label": "CML Djupvävnad, Koppning & Fasciabehandling",
+        "price": 950,
         "duration": "60 minuter",
         "bokadirekt_url": "https://www.bokadirekt.se/boka-tjanst/cml-massage-wellness-katrineholm-33316/djupvavnadsmassage-60-min-1308666"
       }
@@ -212,19 +206,13 @@
       "En effektiv lymfatisk dränering är avgörande för att undvika inflammation, svullnad och bibehålla god hälsa. Aktiviteter som motion, djupandning och lymfmassage kan upprätthålla systemets optimala funktion och främja övergripande välmående."
     ],
     "booking_heading": "Boka din Lymfmassage idag",
-    "booking_intro": "CML Massage & Wellness erbjuder Lymfmassage i 90 minuter där IR Bastu kan läggas till för att förstärka effekterna och få en mer holistisk hälsoupplevelse. Boka din behandling och känn effekten redan idag!",
+    "booking_intro": "CML Massage & Wellness erbjuder Lymfmassage i 90 minuter. Boka din behandling och känn effekten redan idag!",
     "booking_cards": [
       {
-        "label": "Lymfmassage",
-        "price": 1177,
+        "label": "CML Manuell Lymfmassage, Lätthet, Balans & Återhämtning",
+        "price": 1390,
         "duration": "90 minuter",
         "bokadirekt_url": "https://www.bokadirekt.se/boka-tjanst/cml-massage-wellness-katrineholm-33316/lymfmassage-90-min-320441"
-      },
-      {
-        "label": "Lymfmassage 90 min med 30 min IR Bastu",
-        "price": 1245,
-        "duration": "120 minuter",
-        "bokadirekt_url": "https://www.bokadirekt.se/boka-tjanst/cml-massage-wellness-katrineholm-33316/30-min-ir-bastu-och-90-min-lymfmassage-2088092"
       }
     ],
     "reviews": [
@@ -263,12 +251,6 @@
         "price": 785,
         "duration": "60 minuter",
         "bokadirekt_url": "https://www.bokadirekt.se/boka-tjanst/cml-massage-wellness-katrineholm-33316/koppning-60-min-helkropp-320443"
-      },
-      {
-        "label": "Koppning (Helkropp)",
-        "price": 1177,
-        "duration": "90 minuter",
-        "bokadirekt_url": "https://www.bokadirekt.se/boka-tjanst/cml-massage-wellness-katrineholm-33316/koppning-90-min-helkropp-320442"
       }
     ],
     "reviews": [
@@ -372,14 +354,14 @@
     "booking_intro": "CML Massage & Wellness erbjuder Hot Stone Massage i 60 eller 90 minuter. Boka din behandling och känn effekten redan idag!",
     "booking_cards": [
       {
-        "label": "Hot Stone Massage",
-        "price": 800,
+        "label": "CML Hotstone Recovery Massage",
+        "price": 900,
         "duration": "60 minuter",
         "bokadirekt_url": "https://www.bokadirekt.se/boka-tjanst/cml-massage-wellness-katrineholm-33316/hot-stone-massage-60-min-344816"
       },
       {
-        "label": "Hot Stone Massage",
-        "price": 1177,
+        "label": "CML Hotstone Recovery Massage",
+        "price": 1390,
         "duration": "90 minuter",
         "bokadirekt_url": "https://www.bokadirekt.se/boka-tjanst/cml-massage-wellness-katrineholm-33316/hot-stone-massage-90-min-320445"
       }
@@ -448,6 +430,7 @@
       "Under den 45 minuters långa viloperioden utförs en ansiktsmassage medan du slappnar av och leran verkar. Efter denna period sköljs leran av, och en body balm appliceras för att bevara fukt och göra huden ännu lenare. Du kan förvänta dig en djupt avslappnande upplevelse som lämnar huden mjukare, mer strålande och renare. Behandlingen främjar både fysisk och mental välbefinnande genom kombinationen av värmeterapi och lerans naturliga avgiftande egenskaper."
     ],
     "booking_heading": "Boka din Body Clay Wrapping Relax idag",
+    "hidden": true,
     "booking_intro": "Body Clay Wrapping Relax är en holistisk helhetsomfattande hälsoupplevelse som pågår under 180 minuter. Kom in och testa hos CML Massage & Wellness och känn effekten redan idag!",
     "booking_cards": [
       {
@@ -496,6 +479,7 @@
       "Massagen innefattar strykningar, knådningar och tryckpunktsmassage, vilket hjälper till att arbeta in oljorna djupt i huden och musklerna. Den täcker hela kroppen och främjar muskelavslappning samt ökar blodcirkulationen, vilket ger en djupgående effekt. Efter massagen får klienten vila insvept i en varm handduk för att absorbera oljorna och förlänga avslappningseffekten. Det rekommenderas att dricka mycket vatten efter behandlingen för att hjälpa kroppen att eliminera toxiner som frigjorts under exfolieringen och massagen."
     ],
     "booking_heading": "Boka din Aroma Scrub Massage idag",
+    "hidden": true,
     "booking_intro": "CML Massage & Wellness erbjuder Aroma Scrub Massage i 90 minuter där en av två olika dofter kan väljas för en helhetsomfattande hälsoupplevelse. Boka din behandling och känn effekten redan idag!",
     "booking_cards": [
       {
@@ -612,6 +596,7 @@
     ],
     "how_it_works_heading": null,
     "how_it_works_paragraphs": [],
+    "hidden": true,
     "booking_heading": "Boka IR Bastu och Massage idag",
     "booking_intro": "CML Massage & Wellness erbjuder följande kombinationer av massage och bastu för att passa dina behov. Du kan antingen välja valfri massage med 45 minuter bastu eller 30 minuter bastu och en av de nedan. På plats finns även två bastur att välja på.",
     "booking_cards": [
@@ -658,5 +643,85 @@
       }
     ],
     "banner_image": "ir-bastu-och-massage-banner.jpg"
+  },
+  {
+    "id": "thai-traditionell-massage",
+    "hidden": true,
+    "hero_heading": "Boka Thai Traditionell Massage i Katrineholm",
+    "hero_description": "Traditionell thaimassage är en urgammal healingkonst som kombinerar passiv stretchning, akupressurpunkter och rytmiska rörelser. Behandlingen utförs på hela kroppen och syftar till att öppna upp energibanor, öka rörligheten och skapa en djup känsla av välbefinnande.",
+    "how_it_works_heading": "Hur går Thai Traditionell Massage till?",
+    "how_it_works_paragraphs": [
+      "Under en session med Thai Traditionell Massage kombineras djupa stretchningar med akupressur längs kroppens energilinjer. Behandlingen utförs i bekväma kläder och utan olja, vilket skiljer den från de flesta andra massageformer.",
+      "Genom att arbeta med hela kroppen, från fötter till huvud, frigörs spänningar och blockerade energier. Resultatet är ökad flexibilitet, förbättrad cirkulation och en djup känsla av balans och välbefinnande."
+    ],
+    "booking_heading": "Boka din Thai Traditionell Massage idag",
+    "booking_intro": "CML Massage & Wellness erbjuder Thai Traditionell Massage i 60 eller 90 minuter. Boka din behandling och känn effekten redan idag!",
+    "booking_cards": [
+      {
+        "label": "Thai Traditionell Massage",
+        "price": 785,
+        "duration": "60 minuter",
+        "bokadirekt_url": "https://www.bokadirekt.se/places/cml-massage-wellness-katrineholm-33316"
+      },
+      {
+        "label": "Thai Traditionell Massage",
+        "price": 1177,
+        "duration": "90 minuter",
+        "bokadirekt_url": "https://www.bokadirekt.se/places/cml-massage-wellness-katrineholm-33316"
+      }
+    ],
+    "reviews": [],
+    "banner_image": "thai-traditionell-massage.jpg"
+  },
+  {
+    "id": "terapeutisk-massage",
+    "hero_heading": "Boka CML Terapeutisk Massage med Varm Olja i Katrineholm",
+    "hero_description": "CML Terapeutisk Massage med Varm Olja är en holistisk behandling där uppvärmd olja appliceras och arbetas in i kroppen med mjuka, terapeutiska rörelser. Den varma oljan hjälper till att mjuka upp spända muskler, främjar djup avslappning och förbättrar hudens känsla och elasticitet.",
+    "how_it_works_heading": "Hur går Terapeutisk Massage med Varm Olja till?",
+    "how_it_works_paragraphs": [
+      "Under behandlingen värms högkvalitativa oljor upp till en behaglig temperatur och appliceras varsamt över kroppen. De varma oljorna tränger djupt in i musklerna och främjar avslappning från första stund.",
+      "Genom att kombinera värme med terapeutiska massagetekniker uppnås en djupgående effekt som lindrar muskelspänningar, förbättrar cirkulationen och lämnar huden silkeslen. Behandlingen avslutas med en avslappningsperiod där oljorna får verka."
+    ],
+    "booking_heading": "Boka din Terapeutisk Massage med Varm Olja idag",
+    "booking_intro": "CML Massage & Wellness erbjuder Terapeutisk Massage med Varm Olja i 60 eller 90 minuter. Boka din behandling och känn effekten redan idag!",
+    "booking_cards": [
+      {
+        "label": "CML Terapeutisk Massage med Varm Olja",
+        "price": 850,
+        "duration": "60 minuter",
+        "bokadirekt_url": "https://www.bokadirekt.se/places/cml-massage-wellness-katrineholm-33316"
+      },
+      {
+        "label": "CML Terapeutisk Massage med Varm Olja",
+        "price": 1390,
+        "duration": "90 minuter",
+        "bokadirekt_url": "https://www.bokadirekt.se/places/cml-massage-wellness-katrineholm-33316"
+      }
+    ],
+    "reviews": [],
+    "banner_image": "aroma-scrub-massage.jpg"
+  },
+  {
+    "id": "fotmassage",
+    "hidden": true,
+    "hero_heading": "Boka Fotmassage i Katrineholm",
+    "hero_description": "Fotmassage fokuserar på att lindra spänningar och trötthet i fötterna genom tryckpunkter och mjuka rörelser. Behandlingen främjar blodcirkulationen och kan ha positiva effekter på hela kroppens välbefinnande genom reflexzoner i fötterna.",
+    "how_it_works_heading": "Hur går Fotmassage till?",
+    "how_it_works_paragraphs": [
+      "Under en fotmassage bearbetas fötterna med tryckpunkter, stretchningar och mjuka rörelser som stimulerar cirkulationen och lindrar spänningar. Fötterna innehåller reflexzoner som är kopplade till kroppens olika organ och system.",
+      "Genom att stimulera dessa zoner kan behandlingen ha positiva effekter på hela kroppens välbefinnande. Fotmassage är perfekt för dig som står eller går mycket, eller helt enkelt vill unna dina fötter extra omsorg."
+    ],
+    "booking_heading": "Boka din Fotmassage idag",
+    "booking_intro": "CML Massage & Wellness erbjuder Fotmassage i 45 minuter. Boka din behandling och känn effekten redan idag!",
+    "booking_cards": [
+      {
+        "label": "Fotmassage",
+        "price": 695,
+        "duration": "45 minuter",
+        "bokadirekt_url": "https://www.bokadirekt.se/places/cml-massage-wellness-katrineholm-33316"
+      }
+    ],
+    "reviews": [],
+    "banner_image": "fotmassage.jpg"
   }
 ]

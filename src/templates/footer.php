@@ -27,7 +27,9 @@ $services = get_services();
                     <h3>Behandlingar</h3>
                     <ul class="footer-treatments">
                         <?php foreach ($services as $service): ?>
-                            <li><a href="/behandlingar/<?= e($service['id']) ?>"><?= e($service['title']) ?></a></li>
+                            <?php if (!($service['hidden'] ?? false)): ?>
+                                <li><a href="/behandlingar/<?= e($service['id']) ?>"><?= e($service['title']) ?></a></li>
+                            <?php endif; ?>
                         <?php endforeach; ?>
                     </ul>
                 </div>

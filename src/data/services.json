@@ -11,8 +11,8 @@
     ],
     "options": [
       { "label": "Halvkropp", "duration": "60 min", "price": 785 },
-      { "label": "Helkropp", "duration": "60 min", "price": 785 },
-      { "label": "Helkropp", "duration": "90 min", "price": 1177 }
+      { "label": "Helkropp", "duration": "60 min", "price": 800 },
+      { "label": "Helkropp", "duration": "90 min", "price": 1390 }
     ],
     "image": "svensk-klassisk-massage.jpg",
     "featured": true
@@ -28,14 +28,14 @@
       "Ökar rörlighet och flexibilitet i nacke och axlar"
     ],
     "options": [
-      { "duration": "60 min", "price": 785 }
+      { "duration": "45 min", "price": 695 }
     ],
     "image": "head-neck-shoulders.jpg",
     "featured": true
   },
   {
     "id": "djupvavnadsmassage",
-    "title": "Djupvävnadsmassage",
+    "title": "CML Djupvävnad, Koppning & Fasciabehandling",
     "description": "Massering av muskelvävnader för bl.a. smärtlindring och ökad flexibilitet.",
     "long_description": "Djupvävnadsmassage är en kraftfull och terapeutisk massageteknik som syftar till att nå de djupare lagren av muskelvävnad och fascia i kroppen.",
     "benefits": [
@@ -44,15 +44,15 @@
       "Förbättrad rörlighet och flexibilitet"
     ],
     "options": [
-      { "duration": "60 min", "price": 869 },
-      { "duration": "90 min", "price": 1177 }
+      { "duration": "60 min", "price": 950 },
+      { "duration": "90 min", "price": 1390 }
     ],
     "image": "djupvavnadsmassage.jpg",
     "featured": true
   },
   {
     "id": "lymfmassage",
-    "title": "Lymfmassage",
+    "title": "CML Manuell Lymfmassage, Lätthet, Balans & Återhämtning",
     "description": "Stimulerar lymfsystemet för att minska svullnad och stärka immunförsvaret.",
     "long_description": "Lymfmassage är en skonsam massageteknik som stimulerar lymfsystemet för att främja avlägsnande av avfallsprodukter och toxiner från kroppen.",
     "benefits": [
@@ -61,8 +61,7 @@
       "Främjar avgiftning"
     ],
     "options": [
-      { "duration": "90 min", "price": 1177 },
-      { "duration": "120 min", "price": 1245 }
+      { "duration": "90 min", "price": 1390 }
     ],
     "image": "lymfmassage.jpg",
     "featured": true
@@ -78,8 +77,7 @@
       "Minskade muskelspänningar"
     ],
     "options": [
-      { "duration": "60 min", "price": 785 },
-      { "duration": "90 min", "price": 1177 }
+      { "duration": "60 min", "price": 785 }
     ],
     "image": "koppning.jpg",
     "featured": false
@@ -103,7 +101,7 @@
   },
   {
     "id": "hot-stone-massage",
-    "title": "Hot Stone Massage",
+    "title": "CML Hotstone Recovery Massage",
     "description": "Värme från släta stenar används för att lindra muskelspänning och stress.",
     "long_description": "Hot Stone Massage använder uppvärmda basaltstenar som placeras på specifika punkter på kroppen, kombinerat med massagetekniker för djupgående muskelavslappning.",
     "benefits": [
@@ -112,11 +110,63 @@
       "Stressreducering"
     ],
     "options": [
-      { "duration": "60 min", "price": 800 },
-      { "duration": "90 min", "price": 1177 }
+      { "duration": "60 min", "price": 900 },
+      { "duration": "90 min", "price": 1390 }
     ],
     "image": "hot-stone-massage.jpg",
     "featured": false
+  },
+  {
+    "id": "thai-traditionell-massage",
+    "title": "Thai Traditionell Massage",
+    "description": "Traditionell thaimassage med stretchning och akupressur för ökad flexibilitet.",
+    "long_description": "Traditionell thaimassage är en urgammal healingkonst som kombinerar passiv stretchning, akupressurpunkter och rytmiska rörelser för att öppna upp energibanor och skapa djup avslappning.",
+    "benefits": [
+      "Ökad flexibilitet och rörlighet",
+      "Förbättrat energiflöde",
+      "Lindring av muskelspänningar"
+    ],
+    "options": [
+      { "duration": "60 min", "price": 785 },
+      { "duration": "90 min", "price": 1177 }
+    ],
+    "image": "thai-traditionell-massage.jpg",
+    "featured": false,
+    "hidden": true
+  },
+  {
+    "id": "terapeutisk-massage",
+    "title": "CML Terapeutisk Massage med Varm Olja",
+    "description": "En terapeutisk massage med varm olja som mjukar upp muskler och ger djup avslappning.",
+    "long_description": "CML Terapeutisk Massage med Varm Olja är en holistisk behandling där uppvärmd olja appliceras och arbetas in i kroppen med mjuka, terapeutiska rörelser för djup muskelavslappning.",
+    "benefits": [
+      "Djup muskelavslappning",
+      "Förbättrad hudkänsla",
+      "Stressreducering"
+    ],
+    "options": [
+      { "duration": "60 min", "price": 850 },
+      { "duration": "90 min", "price": 1390 }
+    ],
+    "image": "massage-oljor.jpg",
+    "featured": false
+  },
+  {
+    "id": "fotmassage",
+    "title": "Fotmassage",
+    "description": "Avkopplande massage fokuserad på fötterna för att lindra spänningar och förbättra cirkulationen.",
+    "long_description": "Fotmassage fokuserar på att lindra spänningar och trötthet i fötterna genom tryckpunkter och mjuka rörelser, vilket främjar blodcirkulationen och välbefinnande.",
+    "benefits": [
+      "Lindrar trötta och spända fötter",
+      "Förbättrad blodcirkulation",
+      "Avslappning för hela kroppen"
+    ],
+    "options": [
+      { "duration": "45 min", "price": 695 }
+    ],
+    "image": "fotmassage.jpg",
+    "featured": false,
+    "hidden": true
   },
   {
     "id": "body-clay-wrapping-relax",
@@ -132,7 +182,8 @@
       { "duration": "180 min", "price": 2300 }
     ],
     "image": "body-clay-wrapping-relax.jpg",
-    "featured": false
+    "featured": false,
+    "hidden": true
   },
   {
     "id": "aroma-scrub-massage",
@@ -149,7 +200,8 @@
       { "label": "Doft av citrongräs och rosmarin", "duration": "90 min", "price": 1177 }
     ],
     "image": "aroma-scrub-massage.jpg",
-    "featured": false
+    "featured": false,
+    "hidden": true
   },
   {
     "id": "top-to-toe-deluxe-detox",
@@ -184,6 +236,7 @@
       { "label": "Svensk Klassisk Massage 60 min + 30 min IR Bastu", "duration": "90 min", "price": 1000 }
     ],
     "image": "ir-bastu.jpg",
-    "featured": false
+    "featured": false,
+    "hidden": true
   }
 ]
