@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  lint:
+    name: PHP Syntax & JSON Validation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: PHP syntax check
+        run: find . -name '*.php' -not -path './vendor/*' -exec php -l {} + 2>&1 | tee /tmp/php-lint.log && ! grep -q 'Errors parsing' /tmp/php-lint.log
+
+      - name: JSON validation
+        run: |
+          exit_code=0
+          for f in $(find src/data -name '*.json'); do
+            if python3 -c "import json; json.load(open('$f'))"; then
+              echo "✓ $f"
+            else
+              echo "✗ $f"
+              exit_code=1
+            fi
+          done
+          exit $exit_code
