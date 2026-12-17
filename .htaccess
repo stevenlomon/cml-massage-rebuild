@@ -10,6 +10,16 @@ Options -Indexes
     RewriteRule ^src/ - [F,L]
     RewriteRule ^\.git - [F,L]
 
+    # WordPress-kärnuppdateringar skriver över index.php. / ska köra home.php, som inte ingår i WordPress.
+    RewriteRule ^$ home.php [L]
+    RewriteRule ^index\.php$ home.php [L]
+
+    # Den gamla WordPress-installationen ligger kvar i webbroten och får inte köras.
+    RewriteRule ^wp- - [F,L]
+    RewriteRule ^xmlrpc\.php$ - [F,L]
+    RewriteRule ^readme\.html$ - [F,L]
+    RewriteRule ^license\.txt$ - [F,L]
+
     RewriteCond %{REQUEST_FILENAME} !-f
     RewriteCond %{REQUEST_FILENAME} !-d
     RewriteRule ^behandlingar/([\w-]+)/?$ behandlingar.php?slug=$1 [L,QSA]
