@@ -11,6 +11,8 @@ Options -Indexes
     RewriteRule ^\.git - [F,L]
 
     # WordPress-kärnuppdateringar skriver över index.php. / ska köra home.php, som inte ingår i WordPress.
+    # REDIRECT_STATUS stoppar omloppet: utan villkoret startar [L] om regeln och Apache svarar 503.
+    RewriteCond %{ENV:REDIRECT_STATUS} ^$
     RewriteRule ^$ home.php [L]
     RewriteRule ^index\.php$ home.php [L]
 
